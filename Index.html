@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <title>Weather App</title>
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+      <form id="weatherForm">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name"
+          required
+        />
+        <button type="submit">Get Weather</button>
+      </form>
+
+      <div class="error" id="error"></div>
+
+      <div id="weatherData">
+        <div class="icon">
+          <i class="fas fa-cloud-sun" id="weatherIcon"></i>
+        </div>
+        <div class="details">
+          <h2 id="cityName">City Name</h2>
+          <p>Temperature: <span id="temperature">-- °C</span></p>
+          <p>Humidity: <span id="humidity">-- %</span></p>
+          <p>Wind Speed: <span id="windSpeed">-- m/s</span></p>
+        </div>
+
+      </div>
+      <!-- <canvas id="forecastGraph" width="350" height="150"></canvas> -->
+      <div id="daysForecast"></div>
+
+
+      <!-- <footer>
+        <p>Powered by OpenWeatherMap API</p>
+      </footer> -->
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
